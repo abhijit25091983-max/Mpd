@@ -11,17 +11,11 @@ https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starjalsha.smil/chunklist_b19
 #EXTINF:-1,Star Plus HD
 http://38.96.178.205/STARPLUS/index.m3u8
 
-#EXTINF:-1,Sony Aath
-https://sonyliv.joker-verse.workers.dev/master.m3u8?id=1000009255
-
-#EXTINF:-1,Colors HD 
-http://mag.diamondtv.one:80/live/unur/rtdVDBNG2z/200466.ts
-
 #EXTINF:-1,Cine Jomjomat
 https://amg13779-amg13779c1-amgplt0173.playout.now3.amagi.tv/playlist/amg13779-amg13779c1-amgplt0173/playlist.m3u8
 
-#EXTINF:-1,Jalsha Movies HD
-http://mag.diamondtv.one:80/live/unur/rtdVDBNG2z/25090.ts
+#EXTINF:-1,Sony Aath
+https://sonyliv.joker-verse.workers.dev/master.m3u8?id=1000009255
 
 #EXTINF:-1,SET HD
 https://sonyliv.joker-verse.workers.dev/master.m3u8?id=1000009246
